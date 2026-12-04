@@ -1,0 +1,6 @@
+{
+  "name": "ResolveAI – AI Problem Resolution Platform",
+  "description": "AI-powered operational problem resolution workspace driven by four specialized agents: Problem Identifier, Root Cause Analyzer, Solution Generator, and Action Planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
